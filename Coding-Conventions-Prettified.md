@@ -27,7 +27,7 @@ The majority of LMMS's conventions follows the [Qt Coding Style](https://wiki.qt
 Header guards *MUST NOT* begin with an underscore `_`. Identifiers that begin with an underscore + CAPITAL letter are reserved identifiers in C++. If you edit an older file which contains an improper header guard, please fix it to comply with guidelines.
 
 ### Include Order
-The first `#include` in a `cpp` file *MUST BE* its own related header file. Afterwards group `#include`s by type, where groups are separated by a newline, and ordered by name.
+The first `#include` in a `cpp` file *MUST* be its own related header file. Afterwards group `#include`s by type, where groups are separated by a newline, and ordered by name.
 ```cpp
 // MySourceFile.cpp
 #include "MySourceFile.h"
